@@ -1,6 +1,18 @@
 const benchmarkData = {
-  "version": "accepted_test_e12_20261115+EXP-014-20261213-qwen4_test",
+  "version": "accepted_test_e12_20261115+EXP-014-20261213-qwen4_test+test_20261215",
   "models": [
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "passed": 2324,
+      "attempts": 2560,
+      "theme": {
+        "color": "#095689",
+        "symbol": "*",
+        "size": 10
+      },
+      "logo": "assets/brands/gemini-color.svg"
+    },
     {
       "id": "gemini-3.8-flash",
       "name": "Gemini 3.8 Flash",
@@ -44,6 +56,18 @@ const benchmarkData = {
       "logo": "assets/brands/qwen-color.svg"
     },
     {
+      "id": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "passed": 2110,
+      "attempts": 2560,
+      "theme": {
+        "color": "#177663",
+        "symbol": "sun",
+        "size": 11
+      },
+      "logo": "assets/brands/openai.svg"
+    },
+    {
       "id": "gpt-6-astra",
       "name": "GPT-6 Astra",
       "passed": 6295,
@@ -72,6 +96,32 @@ const benchmarkData = {
       "logo": "assets/brands/openai.svg"
     },
     {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "passed": 2080,
+      "attempts": 2560,
+      "theme": {
+        "color": "#146b41",
+        "symbol": "astra",
+        "size": 10
+      },
+      "logo": "assets/brands/openai.svg"
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash (1214)",
+      "passed": 2071,
+      "attempts": 2560,
+      "theme": {
+        "color": "#24409a",
+        "symbol": "s",
+        "size": 6
+      },
+      "logo": "assets/brands/deepseek-color.svg",
+      "parameters": 763205315794,
+      "parameterSource": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V4.1-Flash-1214/revision/1589ebaad349c28fa53ee02584ff0b48c1728522"
+    },
+    {
       "id": "gpt-6-sol",
       "name": "GPT-6 Sol",
       "passed": 6156,
@@ -82,6 +132,18 @@ const benchmarkData = {
         "color": "#2878c8",
         "symbol": "sun",
         "size": 11
+      },
+      "logo": "assets/brands/openai.svg"
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "passed": 2042,
+      "attempts": 2560,
+      "theme": {
+        "color": "#629e55",
+        "symbol": "astra",
+        "size": 10
       },
       "logo": "assets/brands/openai.svg"
     },

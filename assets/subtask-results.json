@@ -9,7 +9,12 @@
     "GLM-5.3 Flash",
     "GPT-5.6 Luna",
     "GPT-5.6 Terra",
-    "GPT-5.6 Sol"
+    "GPT-5.6 Sol",
+    "Gemini 4 Hydrogen",
+    "GPT-6.2 Sol",
+    "GPT-6.3 Astra",
+    "DeepSeek V4.1 Flash (1214)",
+    "GPT-6.2 Astra"
   ],
   "results": {
     "Home": {
@@ -41,6 +46,26 @@
         {
           "passed": 149,
           "n": 153
+        },
+        {
+          "passed": 50,
+          "n": 51
+        },
+        {
+          "passed": 50,
+          "n": 51
+        },
+        {
+          "passed": 51,
+          "n": 51
+        },
+        {
+          "passed": 50,
+          "n": 51
+        },
+        {
+          "passed": 51,
+          "n": 51
         }
       ],
       "aggregate.control_goal": [
@@ -71,6 +96,26 @@
         {
           "passed": 29,
           "n": 30
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
         }
       ],
       "aggregate.control_query": [
@@ -101,6 +146,26 @@
         {
           "passed": 1007,
           "n": 1563
+        },
+        {
+          "passed": 485,
+          "n": 521
+        },
+        {
+          "passed": 358,
+          "n": 521
+        },
+        {
+          "passed": 333,
+          "n": 521
+        },
+        {
+          "passed": 350,
+          "n": 521
+        },
+        {
+          "passed": 311,
+          "n": 521
         }
       ],
       "aggregate.control_query_goal": [
@@ -131,6 +196,26 @@
         {
           "passed": 16,
           "n": 30
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 4,
+          "n": 10
+        },
+        {
+          "passed": 3,
+          "n": 10
+        },
+        {
+          "passed": 4,
+          "n": 10
+        },
+        {
+          "passed": 2,
+          "n": 10
         }
       ],
       "aggregate.goal": [
@@ -161,6 +246,26 @@
         {
           "passed": 29,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "aggregate.query": [
@@ -191,6 +296,26 @@
         {
           "passed": 117,
           "n": 171
+        },
+        {
+          "passed": 47,
+          "n": 57
+        },
+        {
+          "passed": 42,
+          "n": 57
+        },
+        {
+          "passed": 35,
+          "n": 57
+        },
+        {
+          "passed": 41,
+          "n": 57
+        },
+        {
+          "passed": 38,
+          "n": 57
         }
       ],
       "aggregate.query_goal": [
@@ -221,6 +346,26 @@
         {
           "passed": 15,
           "n": 30
+        },
+        {
+          "passed": 7,
+          "n": 10
+        },
+        {
+          "passed": 5,
+          "n": 10
+        },
+        {
+          "passed": 4,
+          "n": 10
+        },
+        {
+          "passed": 5,
+          "n": 10
+        },
+        {
+          "passed": 4,
+          "n": 10
         }
       ],
       "control.complex": [
@@ -251,6 +396,26 @@
         {
           "passed": 285,
           "n": 291
+        },
+        {
+          "passed": 96,
+          "n": 97
+        },
+        {
+          "passed": 95,
+          "n": 97
+        },
+        {
+          "passed": 96,
+          "n": 97
+        },
+        {
+          "passed": 93,
+          "n": 97
+        },
+        {
+          "passed": 96,
+          "n": 97
         }
       ],
       "control.multi_property": [
@@ -281,6 +446,26 @@
         {
           "passed": 123,
           "n": 126
+        },
+        {
+          "passed": 41,
+          "n": 42
+        },
+        {
+          "passed": 41,
+          "n": 42
+        },
+        {
+          "passed": 41,
+          "n": 42
+        },
+        {
+          "passed": 41,
+          "n": 42
+        },
+        {
+          "passed": 41,
+          "n": 42
         }
       ],
       "control.multi_target": [
@@ -311,6 +496,26 @@
         {
           "passed": 66,
           "n": 72
+        },
+        {
+          "passed": 20,
+          "n": 24
+        },
+        {
+          "passed": 21,
+          "n": 24
+        },
+        {
+          "passed": 22,
+          "n": 24
+        },
+        {
+          "passed": 21,
+          "n": 24
+        },
+        {
+          "passed": 22,
+          "n": 24
         }
       ],
       "control.single": [
@@ -341,6 +546,26 @@
         {
           "passed": 284,
           "n": 294
+        },
+        {
+          "passed": 95,
+          "n": 98
+        },
+        {
+          "passed": 96,
+          "n": 98
+        },
+        {
+          "passed": 97,
+          "n": 98
+        },
+        {
+          "passed": 93,
+          "n": 98
+        },
+        {
+          "passed": 97,
+          "n": 98
         }
       ],
       "goal.complex": [
@@ -371,6 +596,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "goal.multi_property": [
@@ -401,6 +646,26 @@
         {
           "passed": 51,
           "n": 57
+        },
+        {
+          "passed": 16,
+          "n": 19
+        },
+        {
+          "passed": 16,
+          "n": 19
+        },
+        {
+          "passed": 18,
+          "n": 19
+        },
+        {
+          "passed": 17,
+          "n": 19
+        },
+        {
+          "passed": 17,
+          "n": 19
         }
       ],
       "goal.multi_target": [
@@ -431,6 +696,26 @@
         {
           "passed": 33,
           "n": 33
+        },
+        {
+          "passed": 10,
+          "n": 11
+        },
+        {
+          "passed": 11,
+          "n": 11
+        },
+        {
+          "passed": 11,
+          "n": 11
+        },
+        {
+          "passed": 11,
+          "n": 11
+        },
+        {
+          "passed": 10,
+          "n": 11
         }
       ],
       "goal.single": [
@@ -461,6 +746,26 @@
         {
           "passed": 159,
           "n": 162
+        },
+        {
+          "passed": 50,
+          "n": 54
+        },
+        {
+          "passed": 49,
+          "n": 54
+        },
+        {
+          "passed": 54,
+          "n": 54
+        },
+        {
+          "passed": 53,
+          "n": 54
+        },
+        {
+          "passed": 53,
+          "n": 54
         }
       ],
       "query.property.device": [
@@ -491,6 +796,26 @@
         {
           "passed": 16,
           "n": 30
+        },
+        {
+          "passed": 6,
+          "n": 10
+        },
+        {
+          "passed": 7,
+          "n": 10
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 7,
+          "n": 10
+        },
+        {
+          "passed": 5,
+          "n": 10
         }
       ],
       "query.property.space": [
@@ -521,6 +846,26 @@
         {
           "passed": 115,
           "n": 171
+        },
+        {
+          "passed": 39,
+          "n": 57
+        },
+        {
+          "passed": 44,
+          "n": 57
+        },
+        {
+          "passed": 49,
+          "n": 57
+        },
+        {
+          "passed": 46,
+          "n": 57
+        },
+        {
+          "passed": 43,
+          "n": 57
         }
       ],
       "query.space.occupants": [
@@ -551,6 +896,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "query.space.person_location": [
@@ -581,6 +946,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "query.target.comparison.top1": [
@@ -611,6 +996,26 @@
         {
           "passed": 74,
           "n": 84
+        },
+        {
+          "passed": 26,
+          "n": 28
+        },
+        {
+          "passed": 25,
+          "n": 28
+        },
+        {
+          "passed": 28,
+          "n": 28
+        },
+        {
+          "passed": 19,
+          "n": 28
+        },
+        {
+          "passed": 28,
+          "n": 28
         }
       ],
       "query.target.comparison.topk": [
@@ -641,6 +1046,26 @@
         {
           "passed": 48,
           "n": 51
+        },
+        {
+          "passed": 16,
+          "n": 17
+        },
+        {
+          "passed": 15,
+          "n": 17
+        },
+        {
+          "passed": 17,
+          "n": 17
+        },
+        {
+          "passed": 12,
+          "n": 17
+        },
+        {
+          "passed": 17,
+          "n": 17
         }
       ],
       "query.target.enum": [
@@ -671,6 +1096,26 @@
         {
           "passed": 6,
           "n": 78
+        },
+        {
+          "passed": 12,
+          "n": 26
+        },
+        {
+          "passed": 1,
+          "n": 26
+        },
+        {
+          "passed": 0,
+          "n": 26
+        },
+        {
+          "passed": 18,
+          "n": 26
+        },
+        {
+          "passed": 0,
+          "n": 26
         }
       ],
       "query.target.quantity": [
@@ -701,6 +1146,26 @@
         {
           "passed": 19,
           "n": 51
+        },
+        {
+          "passed": 10,
+          "n": 17
+        },
+        {
+          "passed": 9,
+          "n": 17
+        },
+        {
+          "passed": 6,
+          "n": 17
+        },
+        {
+          "passed": 11,
+          "n": 17
+        },
+        {
+          "passed": 6,
+          "n": 17
         }
       ],
       "workflow.at": [
@@ -731,6 +1196,26 @@
         {
           "passed": 25,
           "n": 27
+        },
+        {
+          "passed": 8,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 6,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
         }
       ],
       "workflow.before": [
@@ -761,6 +1246,26 @@
         {
           "passed": 27,
           "n": 27
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
         }
       ],
       "workflow.condition_delay": [
@@ -791,6 +1296,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "workflow.condition_follow": [
@@ -821,6 +1346,26 @@
         {
           "passed": 27,
           "n": 27
+        },
+        {
+          "passed": 7,
+          "n": 9
+        },
+        {
+          "passed": 8,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
         }
       ],
       "workflow.condition_window": [
@@ -851,6 +1396,26 @@
         {
           "passed": 29,
           "n": 30
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
         }
       ],
       "workflow.environment_before_process": [
@@ -881,6 +1446,26 @@
         {
           "passed": 25,
           "n": 27
+        },
+        {
+          "passed": 7,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
         }
       ],
       "workflow.environment_deadline": [
@@ -911,6 +1496,26 @@
         {
           "passed": 17,
           "n": 18
+        },
+        {
+          "passed": 6,
+          "n": 6
+        },
+        {
+          "passed": 6,
+          "n": 6
+        },
+        {
+          "passed": 6,
+          "n": 6
+        },
+        {
+          "passed": 6,
+          "n": 6
+        },
+        {
+          "passed": 6,
+          "n": 6
         }
       ],
       "workflow.single": [
@@ -941,6 +1546,26 @@
         {
           "passed": 16,
           "n": 30
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 7,
+          "n": 10
+        },
+        {
+          "passed": 8,
+          "n": 10
         }
       ],
       "workflow.synchronize": [
@@ -971,6 +1596,26 @@
         {
           "passed": 29,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ]
     },
@@ -1003,6 +1648,26 @@
         {
           "passed": 82,
           "n": 90
+        },
+        {
+          "passed": 29,
+          "n": 30
+        },
+        {
+          "passed": 29,
+          "n": 30
+        },
+        {
+          "passed": 29,
+          "n": 30
+        },
+        {
+          "passed": 27,
+          "n": 30
+        },
+        {
+          "passed": 29,
+          "n": 30
         }
       ],
       "aggregate.control_goal": [
@@ -1033,6 +1698,26 @@
         {
           "passed": 14,
           "n": 30
+        },
+        {
+          "passed": 6,
+          "n": 10
+        },
+        {
+          "passed": 6,
+          "n": 10
+        },
+        {
+          "passed": 7,
+          "n": 10
+        },
+        {
+          "passed": 4,
+          "n": 10
+        },
+        {
+          "passed": 6,
+          "n": 10
         }
       ],
       "aggregate.control_query": [
@@ -1063,6 +1748,26 @@
         {
           "passed": 470,
           "n": 744
+        },
+        {
+          "passed": 217,
+          "n": 248
+        },
+        {
+          "passed": 166,
+          "n": 248
+        },
+        {
+          "passed": 149,
+          "n": 248
+        },
+        {
+          "passed": 166,
+          "n": 248
+        },
+        {
+          "passed": 138,
+          "n": 248
         }
       ],
       "aggregate.control_query_goal": [
@@ -1093,6 +1798,26 @@
         {
           "passed": 17,
           "n": 30
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 5,
+          "n": 10
+        },
+        {
+          "passed": 6,
+          "n": 10
+        },
+        {
+          "passed": 5,
+          "n": 10
+        },
+        {
+          "passed": 5,
+          "n": 10
         }
       ],
       "aggregate.goal": [
@@ -1123,6 +1848,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "aggregate.query": [
@@ -1153,6 +1898,26 @@
         {
           "passed": 70,
           "n": 123
+        },
+        {
+          "passed": 36,
+          "n": 41
+        },
+        {
+          "passed": 30,
+          "n": 41
+        },
+        {
+          "passed": 25,
+          "n": 41
+        },
+        {
+          "passed": 25,
+          "n": 41
+        },
+        {
+          "passed": 25,
+          "n": 41
         }
       ],
       "aggregate.query_goal": [
@@ -1183,6 +1948,26 @@
         {
           "passed": 17,
           "n": 30
+        },
+        {
+          "passed": 7,
+          "n": 10
+        },
+        {
+          "passed": 3,
+          "n": 10
+        },
+        {
+          "passed": 2,
+          "n": 10
+        },
+        {
+          "passed": 5,
+          "n": 10
+        },
+        {
+          "passed": 2,
+          "n": 10
         }
       ],
       "control.complex": [
@@ -1213,6 +1998,26 @@
         {
           "passed": 227,
           "n": 231
+        },
+        {
+          "passed": 76,
+          "n": 77
+        },
+        {
+          "passed": 75,
+          "n": 77
+        },
+        {
+          "passed": 77,
+          "n": 77
+        },
+        {
+          "passed": 76,
+          "n": 77
+        },
+        {
+          "passed": 75,
+          "n": 77
         }
       ],
       "control.multi_property": [
@@ -1243,6 +2048,26 @@
         {
           "passed": 64,
           "n": 72
+        },
+        {
+          "passed": 22,
+          "n": 24
+        },
+        {
+          "passed": 22,
+          "n": 24
+        },
+        {
+          "passed": 23,
+          "n": 24
+        },
+        {
+          "passed": 21,
+          "n": 24
+        },
+        {
+          "passed": 23,
+          "n": 24
         }
       ],
       "control.multi_target": [
@@ -1273,6 +2098,26 @@
         {
           "passed": 47,
           "n": 51
+        },
+        {
+          "passed": 16,
+          "n": 17
+        },
+        {
+          "passed": 16,
+          "n": 17
+        },
+        {
+          "passed": 17,
+          "n": 17
+        },
+        {
+          "passed": 15,
+          "n": 17
+        },
+        {
+          "passed": 16,
+          "n": 17
         }
       ],
       "control.single": [
@@ -1303,6 +2148,26 @@
         {
           "passed": 107,
           "n": 114
+        },
+        {
+          "passed": 35,
+          "n": 38
+        },
+        {
+          "passed": 36,
+          "n": 38
+        },
+        {
+          "passed": 38,
+          "n": 38
+        },
+        {
+          "passed": 35,
+          "n": 38
+        },
+        {
+          "passed": 35,
+          "n": 38
         }
       ],
       "goal.complex": [
@@ -1333,6 +2198,26 @@
         {
           "passed": 5,
           "n": 30
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 6,
+          "n": 10
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 5,
+          "n": 10
+        },
+        {
+          "passed": 8,
+          "n": 10
         }
       ],
       "goal.multi_property": [
@@ -1363,6 +2248,26 @@
         {
           "passed": 11,
           "n": 30
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 6,
+          "n": 10
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 6,
+          "n": 10
+        },
+        {
+          "passed": 7,
+          "n": 10
         }
       ],
       "goal.multi_target": [
@@ -1393,6 +2298,26 @@
         {
           "passed": 7,
           "n": 30
+        },
+        {
+          "passed": 4,
+          "n": 10
+        },
+        {
+          "passed": 3,
+          "n": 10
+        },
+        {
+          "passed": 3,
+          "n": 10
+        },
+        {
+          "passed": 5,
+          "n": 10
+        },
+        {
+          "passed": 6,
+          "n": 10
         }
       ],
       "goal.single": [
@@ -1423,6 +2348,26 @@
         {
           "passed": 70,
           "n": 105
+        },
+        {
+          "passed": 32,
+          "n": 35
+        },
+        {
+          "passed": 29,
+          "n": 35
+        },
+        {
+          "passed": 29,
+          "n": 35
+        },
+        {
+          "passed": 23,
+          "n": 35
+        },
+        {
+          "passed": 33,
+          "n": 35
         }
       ],
       "query.property.device": [
@@ -1453,6 +2398,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "query.property.space": [
@@ -1483,6 +2448,26 @@
         {
           "passed": 28,
           "n": 57
+        },
+        {
+          "passed": 13,
+          "n": 19
+        },
+        {
+          "passed": 14,
+          "n": 19
+        },
+        {
+          "passed": 9,
+          "n": 19
+        },
+        {
+          "passed": 13,
+          "n": 19
+        },
+        {
+          "passed": 11,
+          "n": 19
         }
       ],
       "query.target.comparison.top1": [
@@ -1513,6 +2498,26 @@
         {
           "passed": 42,
           "n": 42
+        },
+        {
+          "passed": 13,
+          "n": 14
+        },
+        {
+          "passed": 14,
+          "n": 14
+        },
+        {
+          "passed": 14,
+          "n": 14
+        },
+        {
+          "passed": 9,
+          "n": 14
+        },
+        {
+          "passed": 14,
+          "n": 14
         }
       ],
       "query.target.comparison.topk": [
@@ -1543,6 +2548,26 @@
         {
           "passed": 66,
           "n": 66
+        },
+        {
+          "passed": 21,
+          "n": 22
+        },
+        {
+          "passed": 22,
+          "n": 22
+        },
+        {
+          "passed": 22,
+          "n": 22
+        },
+        {
+          "passed": 21,
+          "n": 22
+        },
+        {
+          "passed": 22,
+          "n": 22
         }
       ],
       "query.target.enum": [
@@ -1573,6 +2598,26 @@
         {
           "passed": 7,
           "n": 60
+        },
+        {
+          "passed": 8,
+          "n": 20
+        },
+        {
+          "passed": 2,
+          "n": 20
+        },
+        {
+          "passed": 2,
+          "n": 20
+        },
+        {
+          "passed": 15,
+          "n": 20
+        },
+        {
+          "passed": 2,
+          "n": 20
         }
       ],
       "query.target.quantity": [
@@ -1603,6 +2648,26 @@
         {
           "passed": 25,
           "n": 45
+        },
+        {
+          "passed": 12,
+          "n": 15
+        },
+        {
+          "passed": 7,
+          "n": 15
+        },
+        {
+          "passed": 6,
+          "n": 15
+        },
+        {
+          "passed": 11,
+          "n": 15
+        },
+        {
+          "passed": 6,
+          "n": 15
         }
       ],
       "workflow.at": [
@@ -1633,6 +2698,26 @@
         {
           "passed": 29,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "workflow.before": [
@@ -1663,6 +2748,26 @@
         {
           "passed": 27,
           "n": 27
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
         }
       ],
       "workflow.condition_delay": [
@@ -1693,6 +2798,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "workflow.condition_follow": [
@@ -1723,6 +2848,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "workflow.condition_window": [
@@ -1753,6 +2898,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "workflow.environment_before_process": [
@@ -1783,6 +2948,26 @@
         {
           "passed": 25,
           "n": 30
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 7,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "workflow.environment_deadline": [
@@ -1813,6 +2998,26 @@
         {
           "passed": 25,
           "n": 27
+        },
+        {
+          "passed": 7,
+          "n": 9
+        },
+        {
+          "passed": 8,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 8,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
         }
       ],
       "workflow.single": [
@@ -1843,6 +3048,26 @@
         {
           "passed": 21,
           "n": 30
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "workflow.synchronize": [
@@ -1873,6 +3098,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 8,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ]
     },
@@ -1905,6 +3150,26 @@
         {
           "passed": 56,
           "n": 63
+        },
+        {
+          "passed": 21,
+          "n": 21
+        },
+        {
+          "passed": 21,
+          "n": 21
+        },
+        {
+          "passed": 21,
+          "n": 21
+        },
+        {
+          "passed": 19,
+          "n": 21
+        },
+        {
+          "passed": 21,
+          "n": 21
         }
       ],
       "aggregate.control_query": [
@@ -1935,6 +3200,26 @@
         {
           "passed": 791,
           "n": 819
+        },
+        {
+          "passed": 262,
+          "n": 273
+        },
+        {
+          "passed": 269,
+          "n": 273
+        },
+        {
+          "passed": 271,
+          "n": 273
+        },
+        {
+          "passed": 250,
+          "n": 273
+        },
+        {
+          "passed": 270,
+          "n": 273
         }
       ],
       "aggregate.query": [
@@ -1965,6 +3250,26 @@
         {
           "passed": 93,
           "n": 96
+        },
+        {
+          "passed": 30,
+          "n": 32
+        },
+        {
+          "passed": 32,
+          "n": 32
+        },
+        {
+          "passed": 32,
+          "n": 32
+        },
+        {
+          "passed": 29,
+          "n": 32
+        },
+        {
+          "passed": 32,
+          "n": 32
         }
       ],
       "control.complex": [
@@ -1995,6 +3300,26 @@
         {
           "passed": 127,
           "n": 129
+        },
+        {
+          "passed": 42,
+          "n": 43
+        },
+        {
+          "passed": 42,
+          "n": 43
+        },
+        {
+          "passed": 43,
+          "n": 43
+        },
+        {
+          "passed": 42,
+          "n": 43
+        },
+        {
+          "passed": 42,
+          "n": 43
         }
       ],
       "control.multi_property": [
@@ -2025,6 +3350,26 @@
         {
           "passed": 51,
           "n": 51
+        },
+        {
+          "passed": 17,
+          "n": 17
+        },
+        {
+          "passed": 17,
+          "n": 17
+        },
+        {
+          "passed": 17,
+          "n": 17
+        },
+        {
+          "passed": 17,
+          "n": 17
+        },
+        {
+          "passed": 17,
+          "n": 17
         }
       ],
       "control.multi_target": [
@@ -2055,6 +3400,26 @@
         {
           "passed": 19,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 9,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 6,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "control.single": [
@@ -2085,6 +3450,26 @@
         {
           "passed": 102,
           "n": 105
+        },
+        {
+          "passed": 35,
+          "n": 35
+        },
+        {
+          "passed": 35,
+          "n": 35
+        },
+        {
+          "passed": 35,
+          "n": 35
+        },
+        {
+          "passed": 34,
+          "n": 35
+        },
+        {
+          "passed": 35,
+          "n": 35
         }
       ],
       "query.property.device": [
@@ -2115,6 +3500,26 @@
         {
           "passed": 36,
           "n": 75
+        },
+        {
+          "passed": 23,
+          "n": 25
+        },
+        {
+          "passed": 17,
+          "n": 25
+        },
+        {
+          "passed": 15,
+          "n": 25
+        },
+        {
+          "passed": 22,
+          "n": 25
+        },
+        {
+          "passed": 20,
+          "n": 25
         }
       ],
       "workflow.at": [
@@ -2145,6 +3550,26 @@
         {
           "passed": 24,
           "n": 24
+        },
+        {
+          "passed": 8,
+          "n": 8
+        },
+        {
+          "passed": 8,
+          "n": 8
+        },
+        {
+          "passed": 8,
+          "n": 8
+        },
+        {
+          "passed": 5,
+          "n": 8
+        },
+        {
+          "passed": 8,
+          "n": 8
         }
       ],
       "workflow.before": [
@@ -2175,6 +3600,26 @@
         {
           "passed": 27,
           "n": 27
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
+        },
+        {
+          "passed": 9,
+          "n": 9
         }
       ],
       "workflow.condition_delay": [
@@ -2205,6 +3650,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "workflow.condition_follow": [
@@ -2235,6 +3700,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "workflow.condition_window": [
@@ -2265,6 +3750,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "workflow.single": [
@@ -2295,6 +3800,26 @@
         {
           "passed": 21,
           "n": 24
+        },
+        {
+          "passed": 8,
+          "n": 8
+        },
+        {
+          "passed": 8,
+          "n": 8
+        },
+        {
+          "passed": 8,
+          "n": 8
+        },
+        {
+          "passed": 8,
+          "n": 8
+        },
+        {
+          "passed": 8,
+          "n": 8
         }
       ]
     },
@@ -2327,6 +3852,26 @@
         {
           "passed": 287,
           "n": 306
+        },
+        {
+          "passed": 100,
+          "n": 102
+        },
+        {
+          "passed": 100,
+          "n": 102
+        },
+        {
+          "passed": 101,
+          "n": 102
+        },
+        {
+          "passed": 96,
+          "n": 102
+        },
+        {
+          "passed": 101,
+          "n": 102
         }
       ],
       "aggregate.control_goal": [
@@ -2357,6 +3902,26 @@
         {
           "passed": 43,
           "n": 60
+        },
+        {
+          "passed": 14,
+          "n": 20
+        },
+        {
+          "passed": 15,
+          "n": 20
+        },
+        {
+          "passed": 16,
+          "n": 20
+        },
+        {
+          "passed": 13,
+          "n": 20
+        },
+        {
+          "passed": 15,
+          "n": 20
         }
       ],
       "aggregate.control_query": [
@@ -2387,6 +3952,26 @@
         {
           "passed": 2268,
           "n": 3126
+        },
+        {
+          "passed": 964,
+          "n": 1042
+        },
+        {
+          "passed": 793,
+          "n": 1042
+        },
+        {
+          "passed": 753,
+          "n": 1042
+        },
+        {
+          "passed": 766,
+          "n": 1042
+        },
+        {
+          "passed": 719,
+          "n": 1042
         }
       ],
       "aggregate.control_query_goal": [
@@ -2417,6 +4002,26 @@
         {
           "passed": 33,
           "n": 60
+        },
+        {
+          "passed": 16,
+          "n": 20
+        },
+        {
+          "passed": 9,
+          "n": 20
+        },
+        {
+          "passed": 9,
+          "n": 20
+        },
+        {
+          "passed": 9,
+          "n": 20
+        },
+        {
+          "passed": 7,
+          "n": 20
         }
       ],
       "aggregate.goal": [
@@ -2447,6 +4052,26 @@
         {
           "passed": 59,
           "n": 60
+        },
+        {
+          "passed": 19,
+          "n": 20
+        },
+        {
+          "passed": 20,
+          "n": 20
+        },
+        {
+          "passed": 19,
+          "n": 20
+        },
+        {
+          "passed": 17,
+          "n": 20
+        },
+        {
+          "passed": 20,
+          "n": 20
         }
       ],
       "aggregate.query": [
@@ -2477,6 +4102,26 @@
         {
           "passed": 280,
           "n": 390
+        },
+        {
+          "passed": 113,
+          "n": 130
+        },
+        {
+          "passed": 104,
+          "n": 130
+        },
+        {
+          "passed": 92,
+          "n": 130
+        },
+        {
+          "passed": 95,
+          "n": 130
+        },
+        {
+          "passed": 95,
+          "n": 130
         }
       ],
       "aggregate.query_goal": [
@@ -2507,6 +4152,26 @@
         {
           "passed": 32,
           "n": 60
+        },
+        {
+          "passed": 14,
+          "n": 20
+        },
+        {
+          "passed": 8,
+          "n": 20
+        },
+        {
+          "passed": 6,
+          "n": 20
+        },
+        {
+          "passed": 10,
+          "n": 20
+        },
+        {
+          "passed": 6,
+          "n": 20
         }
       ],
       "control.complex": [
@@ -2537,6 +4202,26 @@
         {
           "passed": 639,
           "n": 651
+        },
+        {
+          "passed": 214,
+          "n": 217
+        },
+        {
+          "passed": 212,
+          "n": 217
+        },
+        {
+          "passed": 216,
+          "n": 217
+        },
+        {
+          "passed": 211,
+          "n": 217
+        },
+        {
+          "passed": 213,
+          "n": 217
         }
       ],
       "control.multi_property": [
@@ -2567,6 +4252,26 @@
         {
           "passed": 238,
           "n": 249
+        },
+        {
+          "passed": 80,
+          "n": 83
+        },
+        {
+          "passed": 80,
+          "n": 83
+        },
+        {
+          "passed": 81,
+          "n": 83
+        },
+        {
+          "passed": 79,
+          "n": 83
+        },
+        {
+          "passed": 81,
+          "n": 83
         }
       ],
       "control.multi_target": [
@@ -2597,6 +4302,26 @@
         {
           "passed": 132,
           "n": 153
+        },
+        {
+          "passed": 46,
+          "n": 51
+        },
+        {
+          "passed": 46,
+          "n": 51
+        },
+        {
+          "passed": 49,
+          "n": 51
+        },
+        {
+          "passed": 42,
+          "n": 51
+        },
+        {
+          "passed": 48,
+          "n": 51
         }
       ],
       "control.single": [
@@ -2627,6 +4352,26 @@
         {
           "passed": 493,
           "n": 513
+        },
+        {
+          "passed": 165,
+          "n": 171
+        },
+        {
+          "passed": 167,
+          "n": 171
+        },
+        {
+          "passed": 170,
+          "n": 171
+        },
+        {
+          "passed": 162,
+          "n": 171
+        },
+        {
+          "passed": 167,
+          "n": 171
         }
       ],
       "goal.complex": [
@@ -2657,6 +4402,26 @@
         {
           "passed": 35,
           "n": 60
+        },
+        {
+          "passed": 18,
+          "n": 20
+        },
+        {
+          "passed": 16,
+          "n": 20
+        },
+        {
+          "passed": 18,
+          "n": 20
+        },
+        {
+          "passed": 15,
+          "n": 20
+        },
+        {
+          "passed": 18,
+          "n": 20
         }
       ],
       "goal.multi_property": [
@@ -2687,6 +4452,26 @@
         {
           "passed": 62,
           "n": 87
+        },
+        {
+          "passed": 24,
+          "n": 29
+        },
+        {
+          "passed": 22,
+          "n": 29
+        },
+        {
+          "passed": 26,
+          "n": 29
+        },
+        {
+          "passed": 23,
+          "n": 29
+        },
+        {
+          "passed": 24,
+          "n": 29
         }
       ],
       "goal.multi_target": [
@@ -2717,6 +4502,26 @@
         {
           "passed": 40,
           "n": 63
+        },
+        {
+          "passed": 14,
+          "n": 21
+        },
+        {
+          "passed": 14,
+          "n": 21
+        },
+        {
+          "passed": 14,
+          "n": 21
+        },
+        {
+          "passed": 16,
+          "n": 21
+        },
+        {
+          "passed": 16,
+          "n": 21
         }
       ],
       "goal.single": [
@@ -2747,6 +4552,26 @@
         {
           "passed": 229,
           "n": 267
+        },
+        {
+          "passed": 82,
+          "n": 89
+        },
+        {
+          "passed": 78,
+          "n": 89
+        },
+        {
+          "passed": 83,
+          "n": 89
+        },
+        {
+          "passed": 76,
+          "n": 89
+        },
+        {
+          "passed": 86,
+          "n": 89
         }
       ],
       "query.property.device": [
@@ -2777,6 +4602,26 @@
         {
           "passed": 82,
           "n": 135
+        },
+        {
+          "passed": 39,
+          "n": 45
+        },
+        {
+          "passed": 34,
+          "n": 45
+        },
+        {
+          "passed": 33,
+          "n": 45
+        },
+        {
+          "passed": 38,
+          "n": 45
+        },
+        {
+          "passed": 35,
+          "n": 45
         }
       ],
       "query.property.space": [
@@ -2807,6 +4652,26 @@
         {
           "passed": 143,
           "n": 228
+        },
+        {
+          "passed": 52,
+          "n": 76
+        },
+        {
+          "passed": 58,
+          "n": 76
+        },
+        {
+          "passed": 58,
+          "n": 76
+        },
+        {
+          "passed": 59,
+          "n": 76
+        },
+        {
+          "passed": 54,
+          "n": 76
         }
       ],
       "query.space.occupants": [
@@ -2837,6 +4702,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "query.space.person_location": [
@@ -2867,6 +4752,26 @@
         {
           "passed": 30,
           "n": 30
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
+        },
+        {
+          "passed": 10,
+          "n": 10
         }
       ],
       "query.target.comparison.top1": [
@@ -2897,6 +4802,26 @@
         {
           "passed": 116,
           "n": 126
+        },
+        {
+          "passed": 39,
+          "n": 42
+        },
+        {
+          "passed": 39,
+          "n": 42
+        },
+        {
+          "passed": 42,
+          "n": 42
+        },
+        {
+          "passed": 28,
+          "n": 42
+        },
+        {
+          "passed": 42,
+          "n": 42
         }
       ],
       "query.target.comparison.topk": [
@@ -2927,6 +4852,26 @@
         {
           "passed": 114,
           "n": 117
+        },
+        {
+          "passed": 37,
+          "n": 39
+        },
+        {
+          "passed": 37,
+          "n": 39
+        },
+        {
+          "passed": 39,
+          "n": 39
+        },
+        {
+          "passed": 33,
+          "n": 39
+        },
+        {
+          "passed": 39,
+          "n": 39
         }
       ],
       "query.target.enum": [
@@ -2957,6 +4902,26 @@
         {
           "passed": 13,
           "n": 138
+        },
+        {
+          "passed": 20,
+          "n": 46
+        },
+        {
+          "passed": 3,
+          "n": 46
+        },
+        {
+          "passed": 2,
+          "n": 46
+        },
+        {
+          "passed": 33,
+          "n": 46
+        },
+        {
+          "passed": 2,
+          "n": 46
         }
       ],
       "query.target.quantity": [
@@ -2987,6 +4952,26 @@
         {
           "passed": 44,
           "n": 96
+        },
+        {
+          "passed": 22,
+          "n": 32
+        },
+        {
+          "passed": 16,
+          "n": 32
+        },
+        {
+          "passed": 12,
+          "n": 32
+        },
+        {
+          "passed": 22,
+          "n": 32
+        },
+        {
+          "passed": 12,
+          "n": 32
         }
       ],
       "workflow.at": [
@@ -3017,6 +5002,26 @@
         {
           "passed": 78,
           "n": 81
+        },
+        {
+          "passed": 26,
+          "n": 27
+        },
+        {
+          "passed": 27,
+          "n": 27
+        },
+        {
+          "passed": 27,
+          "n": 27
+        },
+        {
+          "passed": 21,
+          "n": 27
+        },
+        {
+          "passed": 27,
+          "n": 27
         }
       ],
       "workflow.before": [
@@ -3047,6 +5052,26 @@
         {
           "passed": 81,
           "n": 81
+        },
+        {
+          "passed": 27,
+          "n": 27
+        },
+        {
+          "passed": 27,
+          "n": 27
+        },
+        {
+          "passed": 27,
+          "n": 27
+        },
+        {
+          "passed": 27,
+          "n": 27
+        },
+        {
+          "passed": 27,
+          "n": 27
         }
       ],
       "workflow.condition_delay": [
@@ -3077,6 +5102,26 @@
         {
           "passed": 90,
           "n": 90
+        },
+        {
+          "passed": 30,
+          "n": 30
+        },
+        {
+          "passed": 30,
+          "n": 30
+        },
+        {
+          "passed": 30,
+          "n": 30
+        },
+        {
+          "passed": 30,
+          "n": 30
+        },
+        {
+          "passed": 30,
+          "n": 30
         }
       ],
       "workflow.condition_follow": [
@@ -3107,6 +5152,26 @@
         {
           "passed": 87,
           "n": 87
+        },
+        {
+          "passed": 27,
+          "n": 29
+        },
+        {
+          "passed": 28,
+          "n": 29
+        },
+        {
+          "passed": 29,
+          "n": 29
+        },
+        {
+          "passed": 28,
+          "n": 29
+        },
+        {
+          "passed": 29,
+          "n": 29
         }
       ],
       "workflow.condition_window": [
@@ -3137,6 +5202,26 @@
         {
           "passed": 89,
           "n": 90
+        },
+        {
+          "passed": 29,
+          "n": 30
+        },
+        {
+          "passed": 29,
+          "n": 30
+        },
+        {
+          "passed": 29,
+          "n": 30
+        },
+        {
+          "passed": 30,
+          "n": 30
+        },
+        {
+          "passed": 29,
+          "n": 30
         }
       ],
       "workflow.environment_before_process": [
@@ -3167,6 +5252,26 @@
         {
           "passed": 50,
           "n": 57
+        },
+        {
+          "passed": 15,
+          "n": 19
+        },
+        {
+          "passed": 19,
+          "n": 19
+        },
+        {
+          "passed": 19,
+          "n": 19
+        },
+        {
+          "passed": 16,
+          "n": 19
+        },
+        {
+          "passed": 19,
+          "n": 19
         }
       ],
       "workflow.environment_deadline": [
@@ -3197,6 +5302,26 @@
         {
           "passed": 42,
           "n": 45
+        },
+        {
+          "passed": 13,
+          "n": 15
+        },
+        {
+          "passed": 14,
+          "n": 15
+        },
+        {
+          "passed": 15,
+          "n": 15
+        },
+        {
+          "passed": 14,
+          "n": 15
+        },
+        {
+          "passed": 15,
+          "n": 15
         }
       ],
       "workflow.single": [
@@ -3227,6 +5352,26 @@
         {
           "passed": 58,
           "n": 84
+        },
+        {
+          "passed": 25,
+          "n": 28
+        },
+        {
+          "passed": 25,
+          "n": 28
+        },
+        {
+          "passed": 25,
+          "n": 28
+        },
+        {
+          "passed": 24,
+          "n": 28
+        },
+        {
+          "passed": 26,
+          "n": 28
         }
       ],
       "workflow.synchronize": [
@@ -3257,9 +5402,29 @@
         {
           "passed": 59,
           "n": 60
+        },
+        {
+          "passed": 20,
+          "n": 20
+        },
+        {
+          "passed": 20,
+          "n": 20
+        },
+        {
+          "passed": 20,
+          "n": 20
+        },
+        {
+          "passed": 18,
+          "n": 20
+        },
+        {
+          "passed": 20,
+          "n": 20
         }
       ]
     }
   },
-  "version": "accepted_test_e12_20261115"
+  "version": "accepted_test_e12_20261115+test_20261215"
 }
