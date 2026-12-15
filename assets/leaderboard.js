@@ -30,7 +30,9 @@
     anchor = button;
     button.setAttribute("aria-expanded", "true");
     bubble.querySelector("strong").textContent = group.dataset.model;
-    bubble.querySelector("dd").textContent = group.dataset.evalDate;
+    for (const cell of bubble.querySelectorAll("dd[data-field]")) {
+      cell.textContent = group.dataset[cell.dataset.field];
+    }
     bubble.querySelector(".board-notes").textContent = group.dataset.notes || "-";
     bubble.hidden = false;
     const box = button.getBoundingClientRect();

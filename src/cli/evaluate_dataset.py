@@ -18,12 +18,16 @@ from src.evaluation.execution.batch import EVALUATION_STYLES
 from src.utils.llm import LLM_CONFIGS, get_llm_config
 
 
+CLI_VERSION = "1.0.1"
+
+
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     """Parse dataset-evaluation subcommands and arguments."""
     parser = argparse.ArgumentParser(
         description="Evaluate DCB datasets",
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
+    parser.add_argument("--version", action="version", version=f"SynthDCB CLI {CLI_VERSION}")
     commands = parser.add_subparsers(dest="command", required=True)
 
     reference = commands.add_parser(
@@ -80,6 +84,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     )
     run.add_argument("--api_protocol", choices=("responses", "chat"),
                      help="override the evaluated agent API protocol")
+    run.add_argument("--reasoning_effort", "--reasoning-effort",
+                     help="agent reasoning effort (e.g. low, medium, high, xhigh); omit to use the provider default")
     run.add_argument("--api_key", help="override the evaluated agent API key")
     run.add_argument("--agent_strategy", choices=("react", "toolcall"), default="react",
                      help="react parses Thought/Action text; toolcall uses native API tools (default: react)")
@@ -237,6 +243,7 @@ def _run(args: argparse.Namespace) -> int:
             result = run_dataset_benchmark(
                 cases,
                 model=args.model,
+                reasoning_effort=args.reasoning_effort,
                 samples_per_task=args.samples_per_task,
                 max_turns=args.max_turns,
                 num_workers=args.num_workers,

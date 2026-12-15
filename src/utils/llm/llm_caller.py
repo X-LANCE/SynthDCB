@@ -43,6 +43,7 @@ def call_llm_api(
     model_scenario: str = "default",
     *,
     model: str | None = None,
+    reasoning_effort: str | None = None,
     max_transport_attempts: int | None = None,
     cache_prefix: str = "",
 ) -> Tuple[str, dict]:
@@ -66,6 +67,10 @@ def call_llm_api(
     service_tier = model_config.get("service_tier")
     if service_tier:
         request_json["service_tier"] = service_tier
+    config.apply_reasoning_effort(
+        request_json, reasoning_effort or model_config.get("reasoning_effort"),
+        responses_api=responses_api,
+    )
     if responses_api:
         request_json.update(
             instructions=compose_system_prompt(system_prompt),

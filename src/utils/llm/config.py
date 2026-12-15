@@ -37,6 +37,16 @@ LLM_CONFIGS.update({
 })
 
 
+def apply_reasoning_effort(request: dict, effort: str | None, *, responses_api: bool) -> None:
+    """Leave provider defaults untouched unless an effort is explicitly configured."""
+    if not effort:
+        return
+    if responses_api:
+        request["reasoning"] = {**(request.get("reasoning") or {}), "effort": effort}
+    else:
+        request["reasoning_effort"] = effort
+
+
 def format_authorization_header(api_key: str | None) -> str:
     """Format an optional API key as an HTTP authorization value."""
     if not api_key:

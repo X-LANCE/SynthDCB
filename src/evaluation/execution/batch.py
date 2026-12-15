@@ -784,6 +784,7 @@ def run_dataset_benchmark(
     progress_callback: Callable[[dict[str, Any]], None] | None = None,
     record_requests: bool = False,
     agent_strategy: str = "react",
+    reasoning_effort: str | None = None,
 ) -> dict[str, Any]:
     """Run or resume one model over a deployed dataset."""
     if not cases:
@@ -791,6 +792,7 @@ def run_dataset_benchmark(
     if agent_strategy not in {"react", "toolcall"}:
         raise ValueError("unknown agent_strategy")
     provider_config = get_llm_config("eval")
+    reasoning_effort = reasoning_effort or provider_config.get("reasoning_effort")
     for name, value in (
         ("samples_per_task", samples_per_task),
         ("max_turns", max_turns),
@@ -951,6 +953,8 @@ def run_dataset_benchmark(
     }
     if record_requests:
         config["agent"]["record_requests"] = True
+    if reasoning_effort:
+        config["agent"]["reasoning_effort"] = reasoning_effort
     if instruction_source is not None:
         config.update(
             {
@@ -965,6 +969,8 @@ def run_dataset_benchmark(
     config_path = run_root / "config.json"
     if config_path.is_file():
         stored_config = load_json(config_path)
+        if stored_config["agent"].get("reasoning_effort") != reasoning_effort:
+            raise ValueError("reasoning effort differs from existing checkpoint; use a separate result_path")
         stored_config["agent"].setdefault("agent_strategy", "toolcall")
         if stored_config["agent"]["agent_strategy"] == "tool-calling":
             stored_config["agent"]["agent_strategy"] = "toolcall"
@@ -1073,6 +1079,7 @@ def run_dataset_benchmark(
         record = _run_dataset_attempt(
             plan,
             model=model,
+            reasoning_effort=reasoning_effort,
             max_turns=max_turns,
             max_transport_attempts=max_transport_attempts,
             reference_snapshot=reference_snapshot,
@@ -1644,6 +1651,7 @@ def _run_dataset_attempt(
     recover_tool_call_errors: bool,
     record_requests: bool = False,
     agent_strategy: str = "react",
+    reasoning_effort: str | None = None,
 ) -> dict[str, Any]:
     """Run the dataset attempt."""
     case = plan.case
@@ -1668,6 +1676,7 @@ def _run_dataset_attempt(
     agent = create_agent(
         client=client,
         model=model,
+        reasoning_effort=reasoning_effort,
         max_transport_attempts=max_transport_attempts,
         require_model_identity=False,
         recover_tool_call_errors=recover_tool_call_errors,

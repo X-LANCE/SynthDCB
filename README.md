@@ -70,6 +70,8 @@ python -m src.cli.evaluate_dataset run \
 
 Use `Car` or `Phone` in both paths for the other domains. Add `--max_tasks 1 --dry_run` to check a split without model calls. Use `--agent_strategy toolcall` for native tool calling. Runs write to `results/` by default.
 
+The evaluation CLI supports `--version` (current version `1.0.1`). Add `--reasoning_effort high` or `--reasoning-effort high` to `run` to set the agent's reasoning effort. Choose a level supported by your provider. Omitting the flag leaves the field out of the request. This setting applies to ReAct and tool calling and leaves the judges unchanged. Use a separate `--result_path` for each effort level.
+
 ## Generation
 
 `src/cli/generate_environment.py` builds device lists and implementations. Optional retrieval reads user-supplied sources via `DCB_RAG_SOURCE_CONFIG`. Running generated device tests requires Linux with `unshare` and `bwrap` enabled.

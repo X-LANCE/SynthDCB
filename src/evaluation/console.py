@@ -107,6 +107,7 @@ class RunConsole:
             "Dataset evaluation",
             (
                 ("Model", args.model),
+                ("Reasoning effort", getattr(args, "reasoning_effort", None) or "provider default"),
                 ("Agent strategy", getattr(args, "agent_strategy", "react")),
                 ("Tasks", task_count if task_count is not None else "pending"),
                 (

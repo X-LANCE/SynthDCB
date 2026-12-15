@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from typing import Any
 
 from src.utils import print_status
-from .config import get_llm_config
+from .config import apply_reasoning_effort, get_llm_config
 from .response import response_to_dict, parse_agent_response
 
 
@@ -64,8 +64,12 @@ class ContextCaller:
         if self.retry_delay_seconds < 0:
             raise ValueError("retry_delay_seconds must be non-negative")
 
-    def call(self, context: dict) -> CallResult:
+    def call(self, context: dict, *, reasoning_effort: str | None = None) -> CallResult:
         request = {"model": self.model, **deepcopy(context)}
+        apply_reasoning_effort(
+            request, reasoning_effort or self.config.get("reasoning_effort"),
+            responses_api=self.responses_api,
+        )
         service_tier = self.config.get("service_tier")
         if service_tier:
             request["service_tier"] = service_tier

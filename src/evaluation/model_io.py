@@ -8,8 +8,10 @@ from .interfaces import AgentTransportError, AgentModelMismatchError
 
 class ModelIO:
     def __init__(self, *, client, model=None, model_scenario="eval", max_transport_attempts=3,
-                 require_model_identity=False, record_requests=False):
+                 require_model_identity=False, record_requests=False, reasoning_effort=None):
         self.config = get_llm_config(model_scenario)
+        if reasoning_effort:
+            self.config["reasoning_effort"] = reasoning_effort
         self.model = model or self.config["model"]
         self.caller = ContextCaller(client=client, config=self.config, model=self.model,
                                     max_transport_attempts=max_transport_attempts,
