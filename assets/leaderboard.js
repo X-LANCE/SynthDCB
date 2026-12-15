@@ -31,6 +31,7 @@
     button.setAttribute("aria-expanded", "true");
     bubble.querySelector("strong").textContent = group.dataset.model;
     bubble.querySelector("dd").textContent = group.dataset.evalDate;
+    bubble.querySelector(".board-notes").textContent = group.dataset.notes || "-";
     bubble.hidden = false;
     const box = button.getBoundingClientRect();
     const center = box.left + box.width / 2;

@@ -4,7 +4,7 @@
   "instruction_style": "conversational",
   "models": [
     "Claude Haiku 4.5",
-    "DeepSeek V4.1 Flash",
+    "DeepSeek V4.1 Flash (1017)",
     "Gemini 3.8 Flash",
     "GLM-5.3 Flash",
     "GPT-5.6 Luna",

@@ -25,9 +25,9 @@ An automated harness that distills device knowledge into executable worlds and v
 
 A scalable benchmark for evaluating agents’ environment awareness and device control, supporting **8 instruction styles**.
 
-- 🏠 **Home**, 🚗 **Car**, and 📱 **Phone:** **22 models** evaluated on **2,560 test tasks** across **32 task subtypes**.
+- 🏠 **Home**, 🚗 **Car**, and 📱 **Phone:** **23 models** evaluated on **2,560 test tasks** across **32 task subtypes**.
 - 🎯 **Informative evaluation:** **20+ diagnostic metrics** assess task outcomes, state correctness, and execution behavior, providing signals to support **reward design for downstream agent training**.
-- 🔍 **Full failure analysis:** **all failed first attempts** analyzed using **12 error categories across 4 groups**, revealing capability gaps and distinct failure patterns across models.
+- 🔍 **Full failure analysis:** **all failed first attempts** from the 22 models in the paper were classified into **12 error categories across 4 groups**, revealing capability gaps and distinct failure patterns across models.
 
 Try **SynthDCB** and share your feedback! 🤗
 

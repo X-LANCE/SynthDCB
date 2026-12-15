@@ -1,5 +1,5 @@
 const benchmarkData = {
-  "version": "accepted_test_e12_20261115",
+  "version": "accepted_test_e12_20261115+EXP-014-20261213-qwen4_test",
   "models": [
     {
       "id": "gemini-3.8-flash",
@@ -28,6 +28,20 @@ const benchmarkData = {
         "size": 6.5
       },
       "logo": "assets/brands/openai.svg"
+    },
+    {
+      "id": "Qwen4-35B-A3B",
+      "name": "Qwen4-35B-A3B",
+      "passed": 6330,
+      "attempts": 7680,
+      "parameters": 56823261843,
+      "parameterSource": "https://huggingface.co/api/models/Qwen/Qwen4-35B-A3B/revision/c93e56b88723044caa5fb44d752795e41f7a0cc8",
+      "theme": {
+        "color": "#7343bb",
+        "symbol": "h",
+        "size": 7.5
+      },
+      "logo": "assets/brands/qwen-color.svg"
     },
     {
       "id": "gpt-6-astra",
@@ -73,7 +87,7 @@ const benchmarkData = {
     },
     {
       "id": "deepseek-v4.1-flash",
-      "name": "DeepSeek V4.1 Flash",
+      "name": "DeepSeek V4.1 Flash (1017)",
       "passed": 2039,
       "attempts": 2560,
       "usdWithCache": 0.0097834240921875,

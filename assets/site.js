@@ -108,7 +108,7 @@
   }
 
   function mainChart() {
-    const f=chartFrame("main-chart",1184,377,{left:54,right:14,top:30,bottom:139},0,100,[0,25,50,75,100],"Test Pass@1 (%)");
+    const f=chartFrame("main-chart",1184,433,{left:54,right:14,top:30,bottom:195},0,100,[0,25,50,75,100],"Test Pass@1 (%)");
     const step=(f.edge-f.left)/data.models.length;
     data.models.forEach((model,i)=>{
       const score=percent(model), x=f.left+step*(i+.5);
